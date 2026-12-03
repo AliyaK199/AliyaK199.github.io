@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aliya Khan · Portfolio</title>
+  <meta name="description" content="Aliya Khan: Computer Science student at UT Arlington working on data science, machine learning and robotics." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235eead4'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='700' text-anchor='middle' fill='%230b1020'>AK</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="logo" aria-label="Back to top">AK<span>.</span></a>
+    <nav aria-label="Main">
+      <ul id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme-toggle" aria-label="Switch light/dark theme" title="Switch theme">
+        <span class="sun">☀</span><span class="moon">☾</span>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <canvas id="network" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <div class="hero-text">
+        <p class="eyebrow mono">Hi, I'm</p>
+        <h1 id="hero-name">Aliya Khan</h1>
+        <p class="hero-role">I work on <span class="typed mono" id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+        <p class="hero-tagline" id="hero-tagline"></p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn primary">See my work</a>
+          <a href="#contact" class="btn ghost">Get in touch</a>
+        </div>
+        <div class="hero-socials" id="hero-socials"></div>
+        </div>
+        <figure class="hero-photo">
+          <div class="photo-frame">
+            <img src="images/aliya.jpg" alt="Portrait of Aliya Khan" width="800" height="1201" />
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats reveal" aria-label="Quick facts">
+      <div class="stats-grid" id="stats"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2 class="section-title reveal"><span class="mono">01.</span> About me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal" id="about-text"></div>
+        <div class="about-card reveal">
+          <div class="terminal">
+            <div class="terminal-bar"><i></i><i></i><i></i><span class="mono">aliya.py</span></div>
+<pre class="mono" id="code-card"><span class="k">class</span> <span class="f">Aliya</span>:
+    school   = <span class="s">"UT Arlington"</span>
+    major    = <span class="s">"Computer Science"</span>
+    grad     = <span class="s">"May 2027"</span>
+    focus    = [<span class="s">"Data Science"</span>, <span class="s">"ML"</span>,
+                <span class="s">"Robotics"</span>]
+
+    <span class="k">def</span> <span class="f">next</span>(self):
+        <span class="k">return</span> <span class="s">"let's build something"</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <h2 class="section-title reveal"><span class="mono">02.</span> Projects</h2>
+      <p class="section-sub reveal">Filter by area, or click a skill further down to see where I've used it. Click any card for details.</p>
+      <div class="filters reveal" id="filters" role="toolbar" aria-label="Filter projects"></div>
+      <p class="active-skill" id="active-skill" hidden></p>
+      <div class="project-grid" id="project-grid"></div>
+
+      <div class="gh-block reveal">
+        <div class="gh-head">
+          <h3>Live from GitHub</h3>
+          <a class="mono small" id="gh-profile" target="_blank" rel="noopener">@AliyaK199 ↗</a>
+        </div>
+        <div class="gh-grid" id="gh-grid"><p class="muted">Loading repositories…</p></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <h2 class="section-title reveal"><span class="mono">03.</span> Experience</h2>
+      <div class="exp" id="exp">
+        <div class="exp-tabs" id="exp-tabs" role="tablist" aria-label="Jobs"></div>
+        <div class="exp-panel" id="exp-panel" role="tabpanel"></div>
+      </div>
+
+      <h3 class="sub-title reveal">Research &amp; publications</h3>
+      <div class="pubs">
+        <article class="pub reveal">
+          <span class="pub-tag">Published · IEEE ICPC2T 2025</span>
+          <h4>Gesture-Controlled Robotic Arm for Real-Time Surgical Tool Assistance</h4>
+          <p class="muted">Khan, A. R., <strong>Khan, A.</strong>, &amp; Faisal, A. Fourth International Conference on Power, Control and Computing Technologies.</p>
+          <p>Second author. I built the YOLOv5 surgical-tool detection model in Python (Intel RealSense depth camera, MediaPipe hand-gesture control of a UFactory Lite 6 arm) and wrote the literature review.</p>
+          <a class="link" href="https://doi.org/10.1109/ICPC2T63847.2025.10958621" target="_blank" rel="noopener">DOI: 10.1109/ICPC2T63847.2025.10958621 ↗</a>
+        </article>
+        <article class="pub reveal">
+          <span class="pub-tag wip">In progress · 2026</span>
+          <h4>Targeted Black-Box Adversarial Attacks on Deep Learning-Based Network Intrusion Detection Systems</h4>
+          <p class="muted"><strong>Khan, A.</strong>, &amp; Ul Haq, S. B.</p>
+          <p>A comparative study of the C&amp;W and JSMA attacks using the CICDDoS2019 dataset.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <h2 class="section-title reveal"><span class="mono">04.</span> Skills</h2>
+      <p class="section-sub reveal">Click a skill to jump to the projects that use it.</p>
+      <div class="skills" id="skills-list"></div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <h2 class="section-title reveal"><span class="mono">05.</span> Education &amp; recognition</h2>
+      <div class="edu-grid">
+        <div class="edu-card reveal" id="edu-card"></div>
+        <div class="side-col">
+          <div class="reveal">
+            <h3 class="sub-title">Achievements</h3>
+            <ul class="awards" id="awards"></ul>
+          </div>
+        </div>
+      </div>
+      <h3 class="sub-title reveal">Certifications</h3>
+      <ul class="certs" id="certs"></ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <h2 class="section-title center reveal"><span class="mono">06.</span> Let's talk</h2>
+      <p class="contact-text reveal">I'm looking for data science, machine learning and software engineering opportunities. If you'd like to work together or just say hi, my inbox is open.</p>
+      <div class="contact-actions reveal">
+        <a class="btn primary" id="email-btn">Say hello</a>
+        <button class="btn ghost" id="copy-email" type="button">Copy email</button>
+      </div>
+      <div class="hero-socials center reveal" id="contact-socials"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="mono small">Designed &amp; built by Aliya Khan · <span id="year"></span></p>
+  </footer>
+
+  <!-- Project details popup -->
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
+    <div id="modal-body"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
