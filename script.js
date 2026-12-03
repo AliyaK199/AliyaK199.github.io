@@ -226,6 +226,7 @@
       const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
       el.textContent = (to * e).toFixed(dec) + suf;
       if (k < 1) requestAnimationFrame(step);
+      else el.textContent = to.toFixed(dec) + suf;
     };
     requestAnimationFrame(step);
   };

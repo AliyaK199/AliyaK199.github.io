@@ -490,3 +490,20 @@ button.skill:hover { border-color: var(--accent); color: var(--accent); transfor
 .cert-date { font-size: 0.75rem; color: var(--muted); margin-top: 6px; }
 @media (max-width: 1000px) { .certs { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .certs { grid-template-columns: 1fr; } }
+
+/* ---------- Phone polish ---------- */
+@media (max-width: 600px) {
+  .hero h1 { font-size: clamp(2.2rem, 11vw, 3rem); white-space: nowrap; }
+  .section-title { font-size: 1.65rem; align-items: baseline; gap: 10px; }
+  .section-title::after { display: none; }
+  .exp-panel h3 { font-size: 1.15rem; line-height: 1.35; }
+  .exp-panel h3 span { display: block; }
+  .exp-tabs { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  .gh-block { padding: 18px; }
+  .gh-grid { grid-template-columns: 1fr; gap: 10px; }
+  .repo { padding: 12px; }
+  .repo b { font-size: 0.8rem; }
+  .repo .meta span:last-child { display: none; }
+  .stat { padding: 20px 12px; }
+  .contact-actions .btn { flex: 1; justify-content: center; }
+}
