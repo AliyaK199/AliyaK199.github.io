@@ -9,7 +9,7 @@ const PROFILE = {
   tagline:
     "Computer Science student at UT Arlington, passionate about data science, with hands-on Python, machine learning and real-world data experience.",
   about: [
-    "I'm a Computer Science student at the University of Texas at Arlington (graduating May 2027, GPA 3.879), working towards the Fundamentals of Artificial Intelligence certificate.",
+    "I'm a Computer Science student at the University of Texas at Arlington (graduating May 2027, GPA 3.895), working towards the Fundamentals of Artificial Intelligence certificate.",
     "I like taking messy, real-world data and turning it into something people can use: a model that forecasts animal shelter intake, a dashboard that helps choose a data center location, or an LLM feature in an enterprise app. I've also published research on gesture-controlled surgical robotics and am working on adversarial attacks against intrusion-detection systems.",
     "Outside class I build websites for my student association and small JavaScript apps for fun.",
   ],
@@ -18,7 +18,7 @@ const PROFILE = {
   githubUser: "AliyaK199",
   linkedin: "https://www.linkedin.com/in/aliyakhan2003",
   stats: [
-    { value: 3.879, decimals: 3, label: "GPA at UTA" },
+    { value: 3.895, decimals: 3, label: "GPA at UTA" },
     { value: 2, label: "Research papers" },
     { value: 4, label: "Roles & internships" },
     { value: 20, suffix: "+", label: "Projects built" },
@@ -73,18 +73,15 @@ const PROJECTS = [
     links: [{ label: "Read the paper", url: "https://doi.org/10.1109/ICPC2T63847.2025.10958621" }],
   },
   {
-    title: "Adversarial Attacks on Intrusion Detection",
-    subtitle: "Research paper in progress",
+    title: "Adversarial Training for Intrusion Detection",
+    subtitle: "Research paper under review · Second author",
     date: "2026",
     categories: ["ml", "research"],
     featured: true,
     icon: "🛡️",
     summary:
-      "Targeted black-box adversarial attacks on deep-learning network intrusion detection systems: a comparative study of C&W and JSMA on the CICDDoS2019 dataset.",
-    points: [
-      "Comparing the Carlini & Wagner (C&W) and JSMA attack methods against deep-learning intrusion detectors.",
-      "Evaluated on the CICDDoS2019 network traffic dataset.",
-    ],
+      "Multi-Budget Adversarial Training over Fuzzy Input Partitions with Per-Sample Robustness Certificates: A Dual-Stage Defense for Neural Intrusion Detection.",
+    points: [],
     tech: ["Python", "Deep Learning", "Adversarial ML", "Cybersecurity"],
     links: [],
   },
@@ -334,7 +331,7 @@ const EDUCATION = {
   school: "University of Texas at Arlington",
   degree: "Bachelor's in Computer Science",
   date: "Graduating 05/2027",
-  gpa: "3.879",
+  gpa: "3.895",
   extra: "Fundamentals of Artificial Intelligence Certificate (in progress)",
   // Course areas shown as tabs.
   areas: [
